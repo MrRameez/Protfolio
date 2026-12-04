@@ -6,8 +6,8 @@ export const PROFILE = {
   githubHandle: '@MrRameez',
   email: 'rameez329732@gmail.com',
   linkedinUrl: 'https://www.linkedin.com/in/rameez-ali-2b5bab2b8/',
-  isEmailConfigured: false,
-  isLinkedinConfigured: false,
+  isEmailConfigured: true,
+  isLinkedinConfigured: true,
   heroHeadline: 'Building Digital Experiences with Python, Web Technologies & AI.',
   heroDescription:
     "I'm passionate about Python programming, modern web development, data analysis, and artificial intelligence. I enjoy learning new technologies and building practical projects that solve real-world problems.",
